@@ -8,6 +8,38 @@ These shortcuts are frequently used in Aptitude, Number System, HCF, LCM, and Si
 
 ---
 
+## Quick Revision Order
+
+```
+## Quick Revision
+
+5  → Last digit is 0 or 5
+10 → Last digit is 0
+
+2  → Last digit is even (0,2,4,6,8)
+
+3  → Sum of digits divisible by 3
+9  → Sum of digits divisible by 9
+
+4  → Last 2 digits divisible by 4
+8  → Last 3 digits divisible by 8
+
+6  → Divisible by both 2 and 3
+12 → Divisible by both 4 and 3
+14 → Divisible by both 7 and 2
+15 → Divisible by both 3 and 5
+18 → Divisible by both 9 and 2
+
+7  → (Last digit × 2), subtract from remaining digits
+13 → (Last digit × 4), add to remaining digits
+17 → (Last digit × 5), subtract from remaining digits
+19 → (Last digit × 2), add to remaining digits
+
+11 → Difference between odd-position sum and even-position sum is divisible by 11
+```
+
+---
+
 # Divisibility by 2
 
 A number is divisible by 2 if its last digit is an even number.
